@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Все задачи</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+  <!-- Задача 1 -->
+  <h2>1. Переключатель темы</h2>
+  <button id="theme-btn">Тёмная тема</button>
+
+  <!-- Задача 2 -->
+  <h2>2. Счётчик символов</h2>
+  <input id="char-input" type="text" maxlength="100" placeholder="Введи текст...">
+  <div id="counter">Введено: 0 / 100</div>
+
+  <!-- Задача 3 -->
+  <h2>3. Список дел</h2>
+  <input id="todo-input" type="text" placeholder="Новое дело...">
+  <button id="add-btn">Добавить</button>
+  <ul id="todo-list"></ul>
+
+  <!-- Задача 6 -->
+  <h2>6. Форма с валидацией</h2>
+  <form id="form" novalidate>
+    <label>Имя:</label>
+    <input id="name" type="text">
+    <div class="error" id="name-error"></div>
+
+    <label>Email:</label>
+    <input id="email" type="text">
+    <div class="error" id="email-error"></div>
+
+    <button type="submit">Отправить</button>
+    <div id="success"></div>    
+  </form>
+
+  <!-- Задача 7 -->
+  <h2>7. Аккордеон (FAQ)</h2>
+  <div class="faq">
+    <div class="item">
+      <button class="question">Что это? <span class="icon">+</span></button>
+      <div class="answer">Это аккордеон.</div>
+    </div>
+    <div class="item">
+      <button class="question">Как работает? <span class="icon">+</span></button>
+      <div class="answer">Открыт может быть только один ответ.</div>
+    </div>
+    <div class="item">
+      <button class="question">Зачем? <span class="icon">+</span></button>
+      <div class="answer">Чтобы тренировать DOM.</div>
+    </div>
+  </div>
+
+  <!-- Задача 8 -->
+  <h2>8. Таймер</h2>
+  <div id="time">10</div>
+  <button id="start-btn">Старт</button>
+  <button id="stop-btn">Стоп</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
